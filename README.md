@@ -2,7 +2,7 @@
 
 Daily Python practice: one commit per solved question.
 
-Solutions are committed automatically by [code-coach](https://github.com/RafaelTavares98),
+Solutions are committed automatically by flow,
 a personal tutor app that teaches with a short lesson, then gives a timed challenge.
 
 - `solutions/YYYY-MM-DD/` holds each attempt, with the result and time in the header.

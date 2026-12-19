@@ -13,3 +13,4 @@
 | 2026-12-18 | [Sum up to n](solutions/2026-12-18/234624_loop-01.py) | easy | passed | 161 s | 2 | 1 |
 | 2026-12-19 | [Price tag](solutions/2026-12-19/000412_fstr-03.py) | easy | skipped | 236 s | 6 | 0 |
 | 2026-12-19 | [Even or odd](solutions/2026-12-19/000709_if-01.py) | easy | passed | 177 s | 7 | 1 |
+| 2026-12-19 | [Square brackets](solutions/2026-12-19/000807_wrap-01.py) | easy | passed | 55 s | 2 | 1 |

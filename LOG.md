@@ -18,3 +18,4 @@
 | 2026-12-19 | [Sign of a number](solutions/2026-12-19/001155_elif-01.py) | easy | passed | 85 s | 2 | 1 |
 | 2026-12-19 | [Score line](solutions/2026-12-19/001542_fstr-04.py) | easy | passed | 225 s | 5 | 1 |
 | 2026-12-19 | [Hello, World!](solutions/2026-12-19/004726_hello-01.py) | easy | passed | 41 s | 3 | 1 |
+| 2026-12-19 | [Number tag](solutions/2026-12-19/005607_fstr-05.py) | easy | passed | 47 s | 1 | 1 |

@@ -8,3 +8,4 @@
 | 2026-12-18 | [Hello, World!](solutions/2026-12-18/190435_hello-01.py) | easy | passed | 40 s | 1 | 1 |
 | 2026-12-18 | [Hello with a name](solutions/2026-12-18/190840_hello-02.py) | easy | failed | 156 s | 4 | 3 |
 | 2026-12-18 | [Area of a rectangle](solutions/2026-12-18/190954_calc-01.py) | easy | passed | 47 s | 1 | 1 |
+| 2026-12-18 | [Double it](solutions/2026-12-18/234116_ret-01.py) | easy | passed | 98 s | 1 | 1 |

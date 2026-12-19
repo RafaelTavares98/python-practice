@@ -16,3 +16,4 @@
 | 2026-12-19 | [Square brackets](solutions/2026-12-19/000807_wrap-01.py) | easy | passed | 55 s | 2 | 1 |
 | 2026-12-19 | [Dollar amount](solutions/2026-12-19/001028_money-01.py) | easy | passed | 40 s | 2 | 1 |
 | 2026-12-19 | [Sign of a number](solutions/2026-12-19/001155_elif-01.py) | easy | passed | 85 s | 2 | 1 |
+| 2026-12-19 | [Score line](solutions/2026-12-19/001542_fstr-04.py) | easy | passed | 225 s | 5 | 1 |

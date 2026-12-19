@@ -10,3 +10,4 @@
 | 2026-12-18 | [Area of a rectangle](solutions/2026-12-18/190954_calc-01.py) | easy | passed | 47 s | 1 | 1 |
 | 2026-12-18 | [Double it](solutions/2026-12-18/234116_ret-01.py) | easy | passed | 98 s | 1 | 1 |
 | 2026-12-18 | [Welcome message](solutions/2026-12-18/234342_fstr-01.py) | easy | skipped | 144 s | 3 | 2 |
+| 2026-12-18 | [Sum up to n](solutions/2026-12-18/234624_loop-01.py) | easy | passed | 161 s | 2 | 1 |

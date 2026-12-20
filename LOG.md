@@ -22,3 +22,4 @@
 | 2026-12-19 | [First in line](solutions/2026-12-19/010234_first-item-01.py) | easy | passed | 22 s | 1 | 1 |
 | 2026-12-19 | [Total](solutions/2026-12-19/010458_sum-01.py) | easy | passed | 11 s | 1 | 1 |
 | 2026-12-19 | [Smallest number](solutions/2026-12-19/010717_min-01.py) | easy | passed | 19 s | 1 | 1 |
+| 2026-12-20 | [Last in line](solutions/2026-12-20/090854_last-item-01.py) | easy | passed | 751 s | 1 | 1 |

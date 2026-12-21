@@ -24,3 +24,4 @@
 | 2026-12-19 | [Smallest number](solutions/2026-12-19/010717_min-01.py) | easy | passed | 19 s | 1 | 1 |
 | 2026-12-20 | [Last in line](solutions/2026-12-20/090854_last-item-01.py) | easy | passed | 751 s | 1 | 1 |
 | 2026-12-21 | [Squares list](solutions/2026-12-21/195206_squares-01.py) | easy | passed | 86 s | 2 | 1 |
+| 2026-12-21 | [Adult or minor](solutions/2026-12-21/195510_age-01.py) | medium | passed | 49 s | 2 | 1 |

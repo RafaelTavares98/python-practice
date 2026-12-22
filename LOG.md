@@ -28,3 +28,4 @@
 | 2026-12-21 | [Welcome message](solutions/2026-12-21/195701_fstr-01.py) | easy | passed | 48 s | 1 | 1 |
 | 2026-12-21 | [Largest number](solutions/2026-12-21/210304_list-01.py) | easy | passed | 329 s | 3 | 1 |
 | 2026-12-21 | [Even or odd](solutions/2026-12-21/211202_if-01.py) | easy | passed | 381 s | 2 | 1 |
+| 2026-12-22 | [Square map](solutions/2026-12-22/173247_square-map-01.py) | easy | passed | 248 s | 1 | 1 |

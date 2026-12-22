@@ -26,3 +26,4 @@
 | 2026-12-21 | [Squares list](solutions/2026-12-21/195206_squares-01.py) | easy | passed | 86 s | 2 | 1 |
 | 2026-12-21 | [Adult or minor](solutions/2026-12-21/195510_age-01.py) | medium | passed | 49 s | 2 | 1 |
 | 2026-12-21 | [Welcome message](solutions/2026-12-21/195701_fstr-01.py) | easy | passed | 48 s | 1 | 1 |
+| 2026-12-21 | [Largest number](solutions/2026-12-21/210304_list-01.py) | easy | passed | 329 s | 3 | 1 |

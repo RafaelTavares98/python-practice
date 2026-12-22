@@ -31,3 +31,4 @@
 | 2026-12-22 | [Square map](solutions/2026-12-22/173247_square-map-01.py) | easy | passed | 248 s | 1 | 1 |
 | 2026-12-22 | [Is it there](solutions/2026-12-22/173543_has-letter-01.py) | easy | passed | 147 s | 1 | 1 |
 | 2026-12-22 | [Last two in line](solutions/2026-12-22/173815_last-two-01.py) | easy | passed | 130 s | 4 | 1 |
+| 2026-12-22 | [Different characters](solutions/2026-12-22/174323_distinct-01.py) | easy | passed | 108 s | 4 | 1 |
